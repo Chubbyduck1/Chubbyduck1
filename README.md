@@ -1,50 +1,13 @@
-# Hey there! I'm Chubbyduck1 🦆 ![](https://komarev.com/ghpvc/?username=Chubbyduck1)
+### Hey, I'm Chubbyduck1 🦆
 
----
+#### A full-stack developer by day ☼ and a Minecraft tool-builder by night ☾
 
-## 👤 About Me
+Building [**MineTools.net**](https://minetools.net) and [**Tycoons.gg**](https://tycoons.gg) on my own
 
-🚀 Huge fan of TypeScript, especially paired with Bun, TanStack Start, and Elysia for full-stack web development!
-<br>
-✉️ Reach me directly via email at Chubbyduck1@proton.me
+- ⛏️ [**MineTools.net**](https://minetools.net): gradients, glyphs, resource packs and more, to make your Minecraft server feel like it's 2026
+- ⚙️ I use daily: `.ts`, `.tsx`, `.java`, `.go`, `.sql`
+- ⚡ Usually on **Bun**, **TanStack Start**, **Elysia** and **Cloudflare**
+- 🧱 Also built: [Canvas](https://github.com/Chubbyduck1/Canvas), [HologramBridge](https://github.com/Chubbyduck1/HologramBridge), [Disk Desktop](https://github.com/Chubbyduck1/Disk-Desktop-Client), etc…
+- 💬 `ping` me about **Minecraft servers**, **real-time systems**, **TypeScript**, **Java**
 
-## Current Projects
-
-- Lead Developer and Owner of Tycoons.gg
-- Lead Developer and Owner of https://MineTools.net
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-**Frameworks & Tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Chubbyduck1&hide_border=true)](https://git.io/streak-stats)
----
-
-## 📫 Connect with Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chubbyduck1)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/chubbyduck1)
-
----
+[Twitter](https://twitter.com/chubbyduck1) · [Chubbyduck1@proton.me](mailto:Chubbyduck1@proton.me)
